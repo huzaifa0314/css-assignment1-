@@ -1,0 +1,21 @@
+h1 {
+    color: red; background-color: rgba(0, 0, 255, 0.856);
+}
+.intro-paragraph {
+    color:purple;
+}
+#color-box {
+    color: red;
+    background-color: yellow;
+    padding: 5px;
+    border-radius: 2%;
+}
+#css{
+    color: purple;background-color: aquamarine;
+    padding: 5px;
+    border-radius: 2%;
+    
+    
+
+
+
